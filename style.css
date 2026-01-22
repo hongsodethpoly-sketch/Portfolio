@@ -1,0 +1,202 @@
+body {
+  background-color: #0f172a;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  background-color: transparent;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  color: #fff !important;
+  margin-left: 15px;
+}
+
+.nav-link:hover {
+  color: #38bdf8 !important;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #38bdf8;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.social-icons a {
+  width: 45px;
+  height: 45px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  transform: translateY(-5px);
+  color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+  }
+
+  .hero img {
+    margin-bottom: 20px;
+  }
+}
+
+.custom-navbar {
+  top: 15px;
+}
+
+.nav-pill {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 10px 20px;
+  border-radius: 50px;
+}
+
+.nav-pill .nav-link {
+  color: #fff !important;
+  padding: 8px 18px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.nav-pill .nav-link:hover,
+.nav-pill .nav-link.active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.section-text {
+  max-width: 700px;
+  margin: auto;
+  opacity: 0.85;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.skills span {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin: 8px;
+}
+
+/* Contact Section */
+.contact-section {
+  background: radial-gradient(
+    circle at top,
+    rgba(56, 189, 248, 0.15),
+    transparent 60%
+  );
+}
+
+.contact-text {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  opacity: 0.9;
+}
+
+.contact-text a {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+/* Form */
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact-input,
+.contact-textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.contact-input:focus,
+.contact-textarea:focus {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Button */
+.contact-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #fff;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-btn i {
+  margin-right: 8px;
+}
+
+.contact-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: translateY(-3px);
+}
